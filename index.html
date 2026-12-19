@@ -16,12 +16,12 @@ html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-t
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}a{color:inherit}
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
-h1{font-size:clamp(46px,9vw,104px);letter-spacing:-.02em}h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.01em}h3{font-size:28px}
+h1{font-size:clamp(40px,8.5vw,104px);letter-spacing:-.02em;overflow-wrap:break-word}h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.01em}h3{font-size:28px}
 .w{max-width:1180px;margin:0 auto;padding:0 22px}
 .top{font-size:13px;color:var(--mut);border-bottom:1px solid var(--line)}.top .w{display:flex;justify-content:space-between;gap:12px;padding:8px 22px;flex-wrap:wrap}
 header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 header.nav .w{display:flex;align-items:center;justify-content:space-between;height:62px}
-.logo{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:26px;text-decoration:none}.logo b{color:var(--gold)}
+.logo{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:26px;text-decoration:none;white-space:nowrap}.logo b{color:var(--gold)}
 nav a{margin-left:20px;text-decoration:none;font-size:15px;color:var(--mut)}nav a:hover{color:var(--ink)}
 .btn{display:inline-block;background:var(--btn);color:var(--btnt);padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px;border:0;cursor:pointer;font-family:inherit}
 .btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
@@ -55,7 +55,7 @@ form{display:grid;gap:12px}label{font-size:14px;color:var(--mut)}input,textarea{
 table{border-collapse:collapse;margin:18px 0;width:100%}td{padding:9px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right}
 footer{background:var(--ink);color:var(--bg);padding:40px 0;font-size:14px}footer a{color:inherit}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:0 6px 20px rgba(0,0,0,.25)}
-@media(max-width:860px){nav a:not(.keep){display:none}.hero .w,.camp .w,.about .w,.ct .w{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.card,.card.big{grid-column:span 1;min-height:300px}.card.big{grid-column:span 2}.rev{grid-template-columns:1fr}section{padding:60px 0}}
+@media(max-width:860px){html{scroll-padding-top:calc(104px + env(safe-area-inset-top,0px))}header.nav .w{height:auto;flex-direction:column;align-items:flex-start;gap:4px;padding-top:10px;padding-bottom:10px}nav{display:flex;gap:18px;overflow-x:auto;max-width:100%}nav a{margin-left:0;white-space:nowrap}.card h3{font-size:24px;overflow-wrap:anywhere}.card small{font-size:13px}.card div{padding:16px}.hero .w,.camp .w,.about .w,.ct .w{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.card,.card.big{grid-column:span 1;min-height:300px}.card.big{grid-column:span 2}.rev{grid-template-columns:1fr}section{padding:60px 0}}
 </style>
 </head>
 <body id="topo">
